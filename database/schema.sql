@@ -205,3 +205,4 @@ ON blockchain_records(transaction_hash);
 -- DATABASE SCHEMA COMPLETED
 -- 6 TABLES + INDEXES
 -- =====================================================
+
